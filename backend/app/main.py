@@ -19,7 +19,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",                 
-        "https://bici-access.vercel.app",      
+        "https://bici-access-ciclopuerto.vercel.app",      
     ],               
     allow_credentials=False,
     allow_methods=["*"],
